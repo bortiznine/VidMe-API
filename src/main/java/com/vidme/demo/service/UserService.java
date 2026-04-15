@@ -5,7 +5,7 @@ import com.vidme.demo.exception.InformationNotFoundException;
 import com.vidme.demo.model.Request.LoginRequest;
 import com.vidme.demo.model.Request.PasswordRequest;
 import com.vidme.demo.model.Response.LoginResponse;
-import com.vidme.demo.model.User;
+import com.vidme.demo.entity.User;
 import com.vidme.demo.repository.UserRepository;
 import com.vidme.demo.security.JWTUtils;
 import org.springframework.beans.factory.annotation.Autowired;

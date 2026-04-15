@@ -1,6 +1,6 @@
 package com.vidme.demo.repository;
 
-import com.vidme.demo.model.Vids;
+import com.vidme.demo.entity.Vids;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

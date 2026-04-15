@@ -4,7 +4,7 @@ package com.vidme.demo.service;
 import com.vidme.demo.exception.InformationExistException;
 import com.vidme.demo.exception.InformationNotFoundException;
 import com.vidme.demo.exception.URLNotFoundException;
-import com.vidme.demo.model.Vids;
+import com.vidme.demo.entity.Vids;
 import com.vidme.demo.repository.VidRepository;
 import com.vidme.demo.security.MyUserDetails;
 import org.springframework.beans.factory.annotation.Autowired;

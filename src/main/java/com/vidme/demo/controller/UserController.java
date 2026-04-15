@@ -2,7 +2,7 @@ package com.vidme.demo.controller;
 
 import com.vidme.demo.model.Request.LoginRequest;
 import com.vidme.demo.model.Request.PasswordRequest;
-import com.vidme.demo.model.User;
+import com.vidme.demo.entity.User;
 import com.vidme.demo.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

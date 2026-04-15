@@ -1,16 +1,13 @@
 package com.vidme.demo.model.Response;
 
+import lombok.Getter;
+import lombok.Setter;
+
 // This class will send back the JWT token
 //if the username and password are correct
+@Getter
+@Setter
 public class LoginResponse {
-
-    public String getJWT() {
-        return JWT;
-    }
-
-    public void setJWT(String JWT) {
-        this.JWT = JWT;
-    }
 
     private String JWT;
 

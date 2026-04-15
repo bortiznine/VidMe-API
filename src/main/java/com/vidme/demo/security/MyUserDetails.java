@@ -1,13 +1,17 @@
 package com.vidme.demo.security;
 
 
-import com.vidme.demo.model.User;
+import com.vidme.demo.entity.User;
+import lombok.Getter;
+import lombok.Setter;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
 
 import java.util.Collection;
 import java.util.HashSet;
 
+@Getter
+@Setter
 public class MyUserDetails implements UserDetails {
     private User user;
 
@@ -50,7 +54,4 @@ public class MyUserDetails implements UserDetails {
         return true;
     }
 
-    public User getUser() {
-        return user;
-    }
 }

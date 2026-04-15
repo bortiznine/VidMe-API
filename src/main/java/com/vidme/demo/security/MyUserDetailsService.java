@@ -1,6 +1,6 @@
 package com.vidme.demo.security;
 
-import com.vidme.demo.model.User;
+import com.vidme.demo.entity.User;
 import com.vidme.demo.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.UserDetails;
